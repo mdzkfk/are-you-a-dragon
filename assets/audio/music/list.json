@@ -1,0 +1,101 @@
+{
+ "title": {
+  "file": "title.ogg",
+  "title": "노을 성채",
+  "bpm": 60,
+  "loop": true,
+  "loopStart": 8.03,
+  "loopEnd": 88.03,
+  "bars": 20,
+  "dur": 88.386,
+  "vol": 0.85,
+  "layers": []
+ },
+ "sky": {
+  "file": "sky.ogg",
+  "title": "구름 위의 전쟁",
+  "bpm": 137.9971,
+  "loop": true,
+  "loopStart": 6.986667,
+  "loopEnd": 90.466667,
+  "bars": 48,
+  "dur": 90.823,
+  "vol": 0.8,
+  "layers": [
+   {
+    "file": "sky_rage.ogg",
+    "on": "rage"
+   }
+  ]
+ },
+ "boss_air": {
+  "file": "boss_air.ogg",
+  "title": "재앙이 하늘을 덮다",
+  "bpm": 144.0129,
+  "loop": true,
+  "loopStart": 4.612917,
+  "loopEnd": 78.772917,
+  "bars": 46,
+  "dur": 79.129,
+  "vol": 0.8,
+  "layers": []
+ },
+ "ground": {
+  "file": "ground.ogg",
+  "title": "대검",
+  "bpm": 96,
+  "loop": true,
+  "loopStart": 5.03,
+  "loopEnd": 95.03,
+  "bars": 36,
+  "dur": 95.386,
+  "vol": 0.82,
+  "layers": [
+   {
+    "file": "ground_rage.ogg",
+    "on": "rage"
+   }
+  ]
+ },
+ "storm": {
+  "file": "storm.ogg",
+  "title": "폭풍의 심장",
+  "bpm": 150,
+  "loop": true,
+  "loopStart": 6.43,
+  "loopEnd": 89.63,
+  "bars": 52,
+  "dur": 89.987,
+  "vol": 0.82,
+  "layers": [
+   {
+    "file": "storm_rage.ogg",
+    "on": "rage"
+   }
+  ]
+ },
+ "victory": {
+  "file": "victory.ogg",
+  "title": "토벌",
+  "bpm": 110,
+  "loop": false,
+  "loopStart": 0,
+  "loopEnd": 0,
+  "bars": 7,
+  "dur": 17.909,
+  "vol": 0.9,
+  "layers": []
+ },
+ "defeat": {
+  "file": "defeat.ogg",
+  "title": "무너지는 주제",
+  "bpm": 63,
+  "loop": false,
+  "loopStart": 0,
+  "loopEnd": 0,
+  "bars": 2,
+  "dur": 10.356,
+  "vol": 0.85,
+  "layers": []
+ }
+}
