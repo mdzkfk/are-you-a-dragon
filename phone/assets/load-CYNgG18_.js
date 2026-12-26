@@ -1,1 +1,0 @@
-export{M as loadWorld}from"./game-BgkK-82Q.js";

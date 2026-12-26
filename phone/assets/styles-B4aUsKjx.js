@@ -1,0 +1,1 @@
+export{U as wear}from"./game-DM5ls9cG.js";
