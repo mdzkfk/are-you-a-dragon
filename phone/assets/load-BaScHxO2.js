@@ -1,1 +1,0 @@
-export{M as loadWorld}from"./game-DM5ls9cG.js";

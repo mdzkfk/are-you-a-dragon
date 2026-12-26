@@ -1,0 +1,1 @@
+export{M as loadWorld}from"./game-D_rQ8qL1.js";
