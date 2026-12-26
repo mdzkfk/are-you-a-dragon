@@ -1,0 +1,1 @@
+export{m as loadWorld}from"./game-DeYhira-.js";
