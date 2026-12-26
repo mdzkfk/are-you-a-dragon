@@ -1,1 +1,0 @@
-export{T as wear}from"./game-DeYhira-.js";

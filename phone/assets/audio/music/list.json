@@ -97,5 +97,41 @@
   "dur": 10.356,
   "vol": 0.85,
   "layers": []
+ },
+ "nest": {
+  "file": "nest.ogg",
+  "title": "지붕 사백 장의 둥지",
+  "bpm": 60,
+  "loop": true,
+  "loopStart": 8.03,
+  "loopEnd": 48.03,
+  "bars": 10,
+  "dur": 48.386,
+  "vol": 0.8,
+  "layers": []
+ },
+ "ask": {
+  "file": "ask.ogg",
+  "title": "닫히지 않는 화음",
+  "bpm": 48,
+  "loop": true,
+  "loopStart": 10.03,
+  "loopEnd": 40.03,
+  "bars": 6,
+  "dur": 40.386,
+  "vol": 0.85,
+  "layers": []
+ },
+ "ask_end": {
+  "file": "ask_end.ogg",
+  "title": "그래",
+  "bpm": 48,
+  "loop": false,
+  "loopStart": 0,
+  "loopEnd": 0,
+  "bars": 3,
+  "dur": 18.436,
+  "vol": 0.9,
+  "layers": []
  }
 }

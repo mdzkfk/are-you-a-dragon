@@ -1,0 +1,1 @@
+export{U as wear}from"./game-BgkK-82Q.js";

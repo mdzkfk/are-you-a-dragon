@@ -97,5 +97,21 @@
   "st_rein": {"files": ["st_rein_1.ogg", "st_rein_2.ogg"], "vol": 1.0, "loop": false, "dur": 1.231, "bus": "sfx", "ref": 12, "pitchVar": 0.05, "hit": [0.152, 0.381]},
   "st_spear_pull": {"files": ["st_spear_pull.ogg"], "vol": 1.0, "loop": false, "dur": 1.751, "bus": "sfx", "ref": 12, "pitchVar": 0.03, "hit": [0.486]},
   "st_horizon": {"files": ["st_horizon.ogg"], "vol": 1.0, "loop": false, "dur": 8.401, "bus": "sfx", "ref": 400, "pitchVar": 0, "hit": [1.174]},
-  "st_horn_back": {"files": ["st_horn_back.ogg"], "vol": 0.387, "loop": false, "dur": 8.201, "bus": "sfx", "ref": 30, "pitchVar": 0, "hit": [1.343]}
+  "st_horn_back": {"files": ["st_horn_back.ogg"], "vol": 0.387, "loop": false, "dur": 8.201, "bus": "sfx", "ref": 30, "pitchVar": 0, "hit": [1.343]},
+  "st_me_yes": {"files": ["st_me_yes_1.ogg", "st_me_yes_2.ogg", "st_me_yes_3.ogg"], "vol": 0.489, "loop": false, "dur": 1.371, "bus": "voice", "ref": 10, "pitchVar": 0, "hit": [0.336, 0.405, 0.518]},
+  "st_wy_yes": {"files": ["st_wy_yes.ogg"], "vol": 0.736, "loop": false, "dur": 2.744, "bus": "voice", "ref": 24, "pitchVar": 0, "hit": [0.535]},
+  "st_me_ask": {"files": ["st_me_ask.ogg"], "vol": 0.375, "loop": false, "dur": 3.429, "bus": "voice", "ref": 12, "pitchVar": 0, "hit": [1.01]},
+  "st_cry_far": {"files": ["st_cry_far.ogg"], "vol": 0.547, "loop": false, "dur": 5.887, "bus": "voice", "ref": 400, "pitchVar": 0, "hit": [2.169]},
+  "st_cry_king": {"files": ["st_cry_king.ogg"], "vol": 0.773, "loop": false, "dur": 5.301, "bus": "voice", "ref": 60, "pitchVar": 0, "hit": [2.401]},
+  "st_bolt5": {"files": ["st_bolt5_1.ogg", "st_bolt5_2.ogg", "st_bolt5_3.ogg"], "vol": 0.761, "loop": false, "dur": 2.799, "bus": "sfx", "ref": 110, "pitchVar": 0, "hit": [0.151, 0.06, 0.049]},
+  "st_neck": {"files": ["st_neck_1.ogg", "st_neck_2.ogg", "st_neck_3.ogg"], "vol": 0.732, "loop": false, "dur": 1.651, "bus": "sfx", "ref": 14, "pitchVar": 0.02, "hit": [0.275, 0.419, 0.214]},
+  "st_flame_out": {"files": ["st_flame_out_1.ogg", "st_flame_out_2.ogg", "st_flame_out_3.ogg"], "vol": 0.5, "loop": false, "dur": 1.401, "bus": "sfx", "ref": 16, "pitchVar": 0.02, "hit": [0.155, 0.172, 0.159]},
+  "st_lift_roof": {"files": ["st_lift_roof_1.ogg", "st_lift_roof_2.ogg", "st_lift_roof_3.ogg"], "vol": 0.878, "loop": false, "dur": 2.491, "bus": "sfx", "ref": 12, "pitchVar": 0.02, "hit": [1.029, 0.735, 0.702]},
+  "st_nest": {"files": ["st_nest.ogg"], "vol": 0.397, "loop": true, "dur": 20.0, "bus": "amb", "ref": 14, "pitchVar": 0, "loopEnd": 20.0},
+  "st_cannon": {"files": ["st_cannon_1.ogg", "st_cannon_2.ogg", "st_cannon_3.ogg"], "vol": 1.0, "loop": false, "dur": 3.2, "bus": "sfx", "ref": 26, "pitchVar": 0.03, "hit": [0.007, 0.021, 0.038]},
+  "st_cannon_cool": {"files": ["st_cannon_cool_1.ogg", "st_cannon_cool_2.ogg"], "vol": 0.3, "loop": false, "dur": 3.0, "bus": "sfx", "ref": 10, "pitchVar": 0.03, "hit": [0.082, 0.03]},
+  "st_broadside": {"files": ["st_broadside.ogg"], "vol": 1.0, "loop": false, "dur": 7.697, "bus": "sfx", "ref": 80, "pitchVar": 0, "hit": [0.058]},
+  "st_helmet": {"files": ["st_helmet.ogg"], "vol": 0.899, "loop": false, "dur": 3.181, "bus": "sfx", "ref": 12, "pitchVar": 0, "hit": [1.763]},
+  "st_helmet_push": {"files": ["st_helmet_push.ogg"], "vol": 0.425, "loop": false, "dur": 2.501, "bus": "sfx", "ref": 12, "pitchVar": 0, "hit": [0.419]},
+  "st_wing_fold": {"files": ["st_wing_fold.ogg"], "vol": 0.539, "loop": false, "dur": 6.309, "bus": "sfx", "ref": 45, "pitchVar": 0, "hit": [3.971]}
 }
